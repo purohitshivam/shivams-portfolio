@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "me": {
+    "name": "", "target_role": "", "domain": "", "target_companies": [],
+    "line": "", "bio60": "", "unusual": "", "location": "", "buckets": [], "work_intro": "",
+    "photos": { "headshot": "", "candids": [] }
+  },
+  "experience": [
+    { "company": "", "role": "", "start": "", "end": "", "team_line": "" }
+  ],
+  "projects": [
+    {
+      "id": "kebab-case-id", "title": "", "context": "work | internship | college | side | live project",
+      "problem": "", "did": "", "role": "", "team_size": null,
+      "number": "", "approx": false, "proof_url": "", "tags": [], "bucket": "",
+      "brief": "", "strength": null, "hero": false,
+      "cover": "", "shots": [], "writeup": ""
+    }
+  ],
+  "education": [ { "school": "", "degree": "", "year": "" } ],
+  "wins": [ { "what": "", "number": "", "year": "" } ],
+  "testimonials": [ { "quote": "", "name": "", "title": "", "company": "", "photo": "" } ],
+  "outside": [ { "what": "", "detail": "", "link": "", "photos": [] } ],
+  "logos": { "worked_with": [], "tools": [] },
+  "contact": { "email": "", "linkedin": "", "resume_url": "", "calendar_url": "" }
+}
