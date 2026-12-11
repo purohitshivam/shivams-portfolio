@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --alpine-ivory: #EAE6DC;
+  --midnight-alpine: #182B36;
+  --glacier-slate: #566A75;
+  --frozen-blue: #9CAFB8;
+  --summit-orange: #FF7628;
+  --sunrise-amber: #FFB647;
+  --snow-white: #F8F7F4;
+  --deep-alpine: #101A22;
+}
+
+@layer base {
+  html {
+    background-color: var(--deep-alpine);
+    color: var(--midnight-alpine);
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+    font-family: var(--font-manrope), -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--deep-alpine);
+    color: var(--midnight-alpine);
+  }
+
+  ::selection {
+    background-color: rgba(255, 118, 40, 0.22);
+    color: var(--midnight-alpine);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--summit-orange);
+    outline-offset: 3px;
+  }
+}
+
+.font-display {
+  font-family: var(--font-montserrat), sans-serif;
+}
+
+.font-mono-exp {
+  font-family: var(--font-ibm-plex-mono), monospace;
+}
+
+/* Editorial scrollbar inside expedition journal */
+.journal-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+
+.journal-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.journal-scroll::-webkit-scrollbar-thumb {
+  background: rgba(86, 106, 117, 0.28);
+  border-radius: 9999px;
+}
+
+.journal-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(24, 43, 54, 0.45);
+}
+
+/* Custom crosshair cursor active only on desktop mountain canvas */
+@media (pointer: fine) {
+  .mountain-canvas-cursor {
+    cursor: none;
+  }
+  .mountain-canvas-cursor button,
+  .mountain-canvas-cursor a,
+  .mountain-canvas-cursor input,
+  .mountain-canvas-cursor textarea {
+    cursor: pointer;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Subtle topographic hairline pattern */
+.topo-grid {
+  background-image:
+    linear-gradient(to right, rgba(24, 43, 54, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(24, 43, 54, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Print layout for clean Resume printing */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #182B36 !important;
+  }
+}
