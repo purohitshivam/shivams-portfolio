@@ -32,7 +32,7 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL || "https://shivampurohit.vercel.app"
+    process.env.NEXT_PUBLIC_SITE_URL || "https://shivams-portfolio-delta.vercel.app"
   ),
   title: {
     default: "STILL CLIMBING. — Shivam Purohit | One Mountain. Two Routes.",
@@ -92,7 +92,9 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "Person",
     name: PROFILE.name,
-    url: process.env.NEXT_PUBLIC_SITE_URL || "https://shivampurohit.vercel.app",
+    url:
+      process.env.NEXT_PUBLIC_SITE_URL ||
+      "https://shivams-portfolio-delta.vercel.app",
     email: `mailto:${PROFILE.email}`,
     sameAs: [PROFILE.linkedin],
     jobTitle: "PGP Candidate — Technology & Business Management | Growth & Strategy",

@@ -4,7 +4,8 @@ import { PERSONAL_MILESTONES } from "@/content/personal";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl =
-    process.env.NEXT_PUBLIC_SITE_URL || "https://shivampurohit.vercel.app";
+    process.env.NEXT_PUBLIC_SITE_URL ||
+    "https://shivams-portfolio-delta.vercel.app";
   const lastModified = new Date();
 
   const staticRoutes: MetadataRoute.Sitemap = [
